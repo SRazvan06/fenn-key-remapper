@@ -1,0 +1,9 @@
+id = "key-remapper"
+name = "Key Remapper"
+icon = "keyboard"
+size = "wide"
+page_size = [600, 520]
+run = ["bin/keyremapper.exe"]
+description = "Visual key remapper: pick a key on the on-screen keyboard or press it on your keyboard, then choose what it becomes."
+author = "Razvan"
+version = "1.0.0"
