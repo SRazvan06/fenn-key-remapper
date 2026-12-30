@@ -1,0 +1,4 @@
+target/
+*.old*.exe
+*.tmp
+__pycache__/
